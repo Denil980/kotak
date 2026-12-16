@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#073763"/>
+      <stop offset="100%" stop-color="#0B4775"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="700" fill="url(#sky)"/>
+  <!-- Warm Sunlit Yellow Arch -->
+  <circle cx="510" cy="480" r="320" fill="#FFC928"/>
+  <!-- Teal Accent Leaf -->
+  <path d="M40 620 Q40 440 210 440 Q210 620 40 620 Z" fill="#48C4C2" opacity="0.88"/>
+  <!-- Left Student (Boy in Uniform) -->
+  <g transform="translate(170,220)">
+    <path d="M40 480 C40 330 100 280 155 280 C210 280 270 330 270 480 Z" fill="url(#shirt)"/>
+    <path d="M138 282 L155 370 L172 282 Z" fill="#073763"/>
+    <circle cx="155" cy="185" r="68" fill="#D99B66"/>
+    <path d="M87 175 C87 110 125 90 158 90 C198 90 225 118 225 175 C205 142 182 134 155 134 C126 134 102 146 87 175 Z" fill="#1E293B"/>
+    <circle cx="134" cy="182" r="6" fill="#1E293B"/>
+    <circle cx="176" cy="182" r="6" fill="#1E293B"/>
+    <path d="M132 212 Q155 232 178 212" fill="none" stroke="#7C2D12" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Center Lead Student (Girl with Blue Ribbons) -->
+  <g transform="translate(360,110)">
+    <path d="M30 590 C30 390 110 330 190 330 C270 330 350 390 350 590 Z" fill="url(#shirt)"/>
+    <!-- Navy Vest & Tie -->
+    <path d="M90 336 L130 590 L250 590 L290 336 L245 336 L190 420 L135 336 Z" fill="#052B50"/>
+    <!-- Braids & Blue Ribbons -->
+    <path d="M112 240 Q95 320 110 400" fill="none" stroke="#1E293B" stroke-width="26" stroke-linecap="round"/>
+    <path d="M268 240 Q285 320 270 400" fill="none" stroke="#1E293B" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="108" cy="395" r="14" fill="#2563EB"/>
+    <circle cx="272" cy="395" r="14" fill="#2563EB"/>
+    <!-- Face -->
+    <circle cx="190" cy="195" r="80" fill="#E2A46F"/>
+    <path d="M110 185 C110 110 152 86 190 86 C232 86 270 112 270 185 C245 148 220 138 190 138 C158 138 132 150 110 185 Z" fill="#1E293B"/>
+    <circle cx="164" cy="192" r="7" fill="#1E293B"/>
+    <circle cx="216" cy="192" r="7" fill="#1E293B"/>
+    <path d="M160 226 Q190 252 220 226" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Right Student (Girl Smiling) -->
+  <g transform="translate(650,240)">
+    <path d="M30 460 C30 320 88 275 140 275 C192 275 250 320 250 460 Z" fill="url(#shirt)"/>
+    <path d="M88 278 L112 460 L168 460 L192 278 L165 278 L140 340 L115 278 Z" fill="#073763"/>
+    <circle cx="140" cy="180" r="64" fill="#D99B66"/>
+    <path d="M76 172 C76 112 110 92 140 92 C172 92 204 114 204 172 C185 144 164 134 140 134 C114 134 94 144 76 172 Z" fill="#1E293B"/>
+    <circle cx="120" cy="178" r="5.5" fill="#1E293B"/>
+    <circle cx="160" cy="178" r="5.5" fill="#1E293B"/>
+    <path d="M118 206 Q140 224 162 206" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

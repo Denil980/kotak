@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2E59"/>
+      <stop offset="55%" stop-color="#14457B"/>
+      <stop offset="100%" stop-color="#1E5D9E"/>
+    </linearGradient>
+    <radialGradient id="sun1" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg1)"/>
+  <rect width="1600" height="900" fill="url(#sun1)"/>
+  <!-- Classroom Windows & Chalkboard -->
+  <rect x="860" y="130" width="600" height="310" rx="18" fill="#0F3A68" stroke="#60A5FA" stroke-opacity="0.25" stroke-width="3"/>
+  <rect x="890" y="160" width="540" height="250" rx="10" fill="#064E3B" stroke="#D97706" stroke-width="6"/>
+  <path d="M940 230h180M940 275h260M940 320h140" stroke="#A7F3D0" stroke-width="6" stroke-linecap="round" stroke-opacity="0.65"/>
+  <circle cx="1310" cy="270" r="46" fill="none" stroke="#FCD34D" stroke-width="5" stroke-opacity="0.6"/>
+  <path d="M1310 224v92M1264 270h92" stroke="#FCD34D" stroke-width="4" stroke-opacity="0.5"/>
+  <!-- Stylized Students & Teacher Silhouettes -->
+  <g transform="translate(820,440)">
+    <rect x="0" y="180" width="640" height="280" rx="20" fill="#082444"/>
+    <!-- Desk 1 -->
+    <rect x="70" y="130" width="160" height="18" rx="6" fill="#F59E0B"/>
+    <circle cx="150" cy="45" r="34" fill="#FDBA74"/>
+    <path d="M105 130c0-32 20-52 45-52s45 20 45 52" fill="#ED1C24"/>
+    <!-- Desk 2 -->
+    <rect x="260" y="145" width="160" height="18" rx="6" fill="#F59E0B"/>
+    <circle cx="340" cy="60" r="32" fill="#FDBA74"/>
+    <path d="M298 145c0-30 18-50 42-50s42 20 42 50" fill="#3B82F6"/>
+    <!-- Desk 3 -->
+    <rect x="450" y="130" width="160" height="18" rx="6" fill="#F59E0B"/>
+    <circle cx="530" cy="48" r="33" fill="#FDBA74"/>
+    <path d="M486 130c0-32 20-50 44-50s44 18 44 50" fill="#10B981"/>
+  </g>
+  <!-- Decorative Books & Geometric Accents -->
+  <circle cx="240" cy="700" r="220" fill="#ED1C24" fill-opacity="0.12"/>
+  <circle cx="1440" cy="760" r="180" fill="#FFFFFF" fill-opacity="0.06"/>
+</svg>

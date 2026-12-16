@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A2342"/>
+      <stop offset="55%" stop-color="#1D3557"/>
+      <stop offset="100%" stop-color="#2B4C7E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <circle cx="1200" cy="240" r="280" fill="#FBBF24" fill-opacity="0.14"/>
+  <!-- University Library Arches & Bookshelves -->
+  <g transform="translate(880,120)" opacity="0.9">
+    <rect x="0" y="40" width="580" height="460" rx="20" fill="#0F2D52" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="3"/>
+    <rect x="40" y="90" width="500" height="22" rx="4" fill="#92400E"/>
+    <rect x="60" y="40" width="26" height="50" fill="#ED1C24"/>
+    <rect x="92" y="48" width="22" height="42" fill="#3B82F6"/>
+    <rect x="120" y="36" width="30" height="54" fill="#F59E0B"/>
+    <rect x="156" y="46" width="24" height="44" fill="#10B981"/>
+    <rect x="40" y="210" width="500" height="22" rx="4" fill="#92400E"/>
+    <rect x="340" y="160" width="28" height="50" fill="#EC4899"/>
+    <rect x="374" y="166" width="24" height="44" fill="#60A5FA"/>
+    <rect x="404" y="156" width="30" height="54" fill="#FBBF24"/>
+    <!-- Graduation Cap Emblem -->
+    <g transform="translate(230,300)">
+      <polygon points="80,10 160,48 80,86 0,48" fill="#ED1C24"/>
+      <path d="M34 65v36c0 18 22 30 46 30s46-12 46-30V65" fill="#F8FAFC"/>
+      <line x1="150" y1="52" x2="150" y2="112" stroke="#FBBF24" stroke-width="5"/>
+      <circle cx="150" cy="116" r="7" fill="#FBBF24"/>
+    </g>
+  </g>
+</svg>
